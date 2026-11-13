@@ -3,5 +3,17 @@
   "openaiProvider.streamError": "API stream error: {message}",
   "openaiProvider.noBaseUrl": "Base URL is not set (Settings → Extension → OpenAI Compatible Provider)",
   "openaiProvider.refused": "The response was cut off by the content filter",
-  "openaiProvider.promptNote": "The instructions sent to the AI (system prompt) are shared by all providers and configured in AI Chat (Settings → Extension → AI Chat: default prompt and additions). This provider only converts those instructions and the conversation into this API's format; it has no prompt of its own."
+  "openaiProvider.promptNote": "The instructions sent to the AI (system prompt) are shared by all providers and configured in AI Chat (Settings → Extension → AI Chat: default prompt and additions). This provider only converts those instructions and the conversation into this API's format; it has no prompt of its own.",
+  "openaiProvider.settings.prompt_note.label": "About the system prompt",
+  "openaiProvider.settings.label.label": "Display name",
+  "openaiProvider.settings.label.description": "The name shown in the ai-chat provider list (can be changed to match the endpoint, e.g. LM Studio / OpenRouter). When empty, the default name in the display language is used",
+  "openaiProvider.settings.label.placeholder": "OpenAI Compatible",
+  "openaiProvider.settings.base_url.label": "Base URL",
+  "openaiProvider.settings.base_url.description": "Include the trailing /v1. e.g. http://localhost:1234/v1 (LM Studio), https://openrouter.ai/api/v1",
+  "openaiProvider.settings.api_key.label": "API key",
+  "openaiProvider.settings.api_key.placeholder": "sk-... (leave empty when not needed, e.g. local servers)",
+  "openaiProvider.settings.model.label": "Default model",
+  "openaiProvider.settings.model.description": "The /models list is fetched once the base URL (and the API key if needed) is saved (↻ to refetch, ✎ to type it in)",
+  "openaiProvider.settings.max_tokens.label": "Max output tokens (0 to leave unset)",
+  "openaiProvider.defaultLabel": "OpenAI Compatible"
 }

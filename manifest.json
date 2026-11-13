@@ -3,7 +3,7 @@
   "name": "OpenAI Compatible Provider",
   "description": "OpenAI Chat Completions API とその互換エンドポイント（Gemini 互換 / DeepSeek / Groq / OpenRouter / LM Studio / ollama 等）を ai-chat のプロバイダーとして提供する。",
   "author": "WhiteCanvas Dev",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "minAppVersion": "0.1.0",
   "type": "extension",
   "permissions": [
@@ -29,30 +29,40 @@
     "prompt_note": {
       "type": "info",
       "label": "システムプロンプトについて",
+      "labelKey": "openaiProvider.settings.prompt_note.label",
       "i18nKey": "openaiProvider.promptNote",
       "collapsible": false
     },
     "label": {
       "type": "string",
       "label": "表示名",
-      "default": "OpenAI 互換",
-      "description": "ai-chat のプロバイダー一覧に出る名前（LM Studio / OpenRouter 等、接続先に合わせて変更できる）"
+      "labelKey": "openaiProvider.settings.label.label",
+      "default": "",
+      "placeholder": "OpenAI 互換",
+      "placeholderKey": "openaiProvider.settings.label.placeholder",
+      "description": "ai-chat のプロバイダー一覧に出る名前（LM Studio / OpenRouter 等、接続先に合わせて変更できる）。空欄なら表示言語に合わせた既定の名前",
+      "descriptionKey": "openaiProvider.settings.label.description"
     },
     "base_url": {
       "type": "string",
       "label": "ベース URL",
+      "labelKey": "openaiProvider.settings.base_url.label",
       "default": "https://api.openai.com/v1",
-      "description": "末尾の /v1 まで含める。例: http://localhost:1234/v1（LM Studio）、https://openrouter.ai/api/v1"
+      "description": "末尾の /v1 まで含める。例: http://localhost:1234/v1（LM Studio）、https://openrouter.ai/api/v1",
+      "descriptionKey": "openaiProvider.settings.base_url.description"
     },
     "api_key": {
       "type": "secret",
       "label": "API キー",
+      "labelKey": "openaiProvider.settings.api_key.label",
       "default": "",
-      "placeholder": "sk-...（ローカルサーバーなど不要な場合は空のまま）"
+      "placeholder": "sk-...（ローカルサーバーなど不要な場合は空のまま）",
+      "placeholderKey": "openaiProvider.settings.api_key.placeholder"
     },
     "model": {
       "type": "select",
       "label": "既定のモデル",
+      "labelKey": "openaiProvider.settings.model.label",
       "default": "gpt-5",
       "optionsFrom": {
         "api": "ai-provider:openai.models",
@@ -61,11 +71,13 @@
         "label": "label"
       },
       "placeholder": "gpt-5",
-      "description": "ベース URL（と必要なら API キー）を保存すると /models の一覧を取得する（↻ で再取得、✎ で手入力）"
+      "description": "ベース URL（と必要なら API キー）を保存すると /models の一覧を取得する（↻ で再取得、✎ で手入力）",
+      "descriptionKey": "openaiProvider.settings.model.description"
     },
     "max_tokens": {
       "type": "number",
       "label": "最大出力トークン数（0 で未指定）",
+      "labelKey": "openaiProvider.settings.max_tokens.label",
       "default": 0
     }
   }

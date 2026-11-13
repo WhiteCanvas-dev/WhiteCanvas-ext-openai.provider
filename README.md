@@ -21,15 +21,15 @@ Lets AI Chat use OpenAI's Chat Completions API, or any service with a compatible
 
 ## Settings
 
-Change these under Settings → Extension → OpenAI Compatible Provider. The labels are shown in Japanese.
+Change these under Settings → Extension → OpenAI Compatible Provider.
 
 | Setting | What it controls | Default |
 |---|---|---|
-| Display name (表示名) | The name shown in AI Chat's provider list. Change it to match where you connect | `OpenAI 互換` |
-| Base URL (ベース URL) | Where to connect, including `/v1` | `https://api.openai.com/v1` |
-| API key (API キー) | The service's API key. Shown masked. Leave empty if not needed | Empty |
-| Default model (既定のモデル) | The model AI Chat uses unless you pick another in the panel. The list comes from the service's `/models`; ↻ fetches it again, ✎ lets you type a model ID | `gpt-5` |
-| Max output tokens (最大出力トークン数（0 で未指定）) | The longest answer the model may write at once. 0 leaves it to the service | 0 |
+| Display name | The name shown in AI Chat's provider list. Change it to match where you connect. When empty, the default name in the display language is used | Empty (`OpenAI Compatible`) |
+| Base URL | Where to connect, including `/v1` | `https://api.openai.com/v1` |
+| API key | The service's API key. Shown masked. Leave empty if not needed | Empty |
+| Default model | The model AI Chat uses unless you pick another in the panel. The list comes from the service's `/models`; ↻ fetches it again, ✎ lets you type a model ID | `gpt-5` |
+| Max output tokens (0 to leave unset) | The longest answer the model may write at once. 0 leaves it to the service | 0 |
 
 The instructions sent to the AI (system prompt) are not set here. They are shared by all providers and set in AI Chat.
 

@@ -25,6 +25,15 @@ function setting(key, fallback) {
   return v == null || v === '' ? fallback : v;
 }
 
+// 以前の既定値。設定を保存したときにこの値がそのまま残っている環境があるので、既定の名前として扱い表示言語に合わせる
+var LEGACY_DEFAULT_LABEL = 'OpenAI 互換';
+
+function providerLabel() {
+  var v = String(setting('label', '')).trim();
+  if (v === '' || v === LEGACY_DEFAULT_LABEL) return t('openaiProvider.defaultLabel');
+  return v;
+}
+
 function apiKey() {
   var k = app.settings.get('api_key');
   return k ? String(k) : '';
@@ -123,7 +132,7 @@ function convertTools(tools) {
 app.ext.provide('ai-provider:' + PROVIDER_ID + '.info', function () {
   return {
     id: PROVIDER_ID,
-    label: String(setting('label', 'OpenAI 互換')),
+    label: providerLabel(),
     // ローカルサーバーはキー不要なので、ベース URL があれば設定済みとみなす
     configured: String(setting('base_url', '')) !== '',
     defaultModel: String(setting('model', DEFAULT_MODEL)),

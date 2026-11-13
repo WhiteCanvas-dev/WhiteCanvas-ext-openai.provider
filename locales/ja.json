@@ -3,5 +3,17 @@
   "openaiProvider.streamError": "API のストリームでエラー: {message}",
   "openaiProvider.noBaseUrl": "ベース URL が設定されていません（設定 → Extension → OpenAI Compatible Provider）",
   "openaiProvider.refused": "コンテンツフィルターにより応答が打ち切られました",
-  "openaiProvider.promptNote": "AI に渡す指示（システムプロンプト）はプロバイダーごとではなく、AI Chat 側の設定で全プロバイダー共通です（設定 → Extension → AI Chat の「既定のシステムプロンプト」と「追記分」）。このプロバイダーは、その指示と会話をこの API の形式に変換して送るだけで、独自のプロンプトは持ちません。"
+  "openaiProvider.promptNote": "AI に渡す指示（システムプロンプト）はプロバイダーごとではなく、AI Chat 側の設定で全プロバイダー共通です（設定 → Extension → AI Chat の「既定のシステムプロンプト」と「追記分」）。このプロバイダーは、その指示と会話をこの API の形式に変換して送るだけで、独自のプロンプトは持ちません。",
+  "openaiProvider.settings.prompt_note.label": "システムプロンプトについて",
+  "openaiProvider.settings.label.label": "表示名",
+  "openaiProvider.settings.label.description": "ai-chat のプロバイダー一覧に出る名前（LM Studio / OpenRouter 等、接続先に合わせて変更できる）。空欄なら表示言語に合わせた既定の名前",
+  "openaiProvider.settings.label.placeholder": "OpenAI 互換",
+  "openaiProvider.settings.base_url.label": "ベース URL",
+  "openaiProvider.settings.base_url.description": "末尾の /v1 まで含める。例: http://localhost:1234/v1（LM Studio）、https://openrouter.ai/api/v1",
+  "openaiProvider.settings.api_key.label": "API キー",
+  "openaiProvider.settings.api_key.placeholder": "sk-...（ローカルサーバーなど不要な場合は空のまま）",
+  "openaiProvider.settings.model.label": "既定のモデル",
+  "openaiProvider.settings.model.description": "ベース URL（と必要なら API キー）を保存すると /models の一覧を取得する（↻ で再取得、✎ で手入力）",
+  "openaiProvider.settings.max_tokens.label": "最大出力トークン数（0 で未指定）",
+  "openaiProvider.defaultLabel": "OpenAI 互換"
 }
