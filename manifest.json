@@ -3,7 +3,7 @@
   "name": "OpenAI Compatible Provider",
   "description": "OpenAI Chat Completions API とその互換エンドポイント（Gemini 互換 / DeepSeek / Groq / OpenRouter / LM Studio / ollama 等）を ai-chat のプロバイダーとして提供する。",
   "author": "WhiteCanvas Dev",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "minAppVersion": "0.1.0",
   "type": "extension",
   "permissions": [
