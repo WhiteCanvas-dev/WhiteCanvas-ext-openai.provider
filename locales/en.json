@@ -15,5 +15,6 @@
   "openaiProvider.settings.model.label": "Default model",
   "openaiProvider.settings.model.description": "The /models list is fetched once the base URL (and the API key if needed) is saved (↻ to refetch, ✎ to type it in)",
   "openaiProvider.settings.max_tokens.label": "Max output tokens (0 to leave unset)",
-  "openaiProvider.defaultLabel": "OpenAI Compatible"
+  "openaiProvider.defaultLabel": "OpenAI Compatible",
+  "openaiProvider.manifest.description": "Provides the OpenAI Chat Completions API and compatible endpoints (Gemini-compatible, DeepSeek, Groq, OpenRouter, LM Studio, ollama, and others) to ai-chat."
 }

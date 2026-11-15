@@ -15,5 +15,6 @@
   "openaiProvider.settings.model.label": "既定のモデル",
   "openaiProvider.settings.model.description": "ベース URL（と必要なら API キー）を保存すると /models の一覧を取得する（↻ で再取得、✎ で手入力）",
   "openaiProvider.settings.max_tokens.label": "最大出力トークン数（0 で未指定）",
-  "openaiProvider.defaultLabel": "OpenAI 互換"
+  "openaiProvider.defaultLabel": "OpenAI 互換",
+  "openaiProvider.manifest.description": "OpenAI Chat Completions API とその互換エンドポイント（Gemini 互換 / DeepSeek / Groq / OpenRouter / LM Studio / ollama 等）を ai-chat のプロバイダーとして提供する。"
 }
